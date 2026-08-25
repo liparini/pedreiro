@@ -280,7 +280,7 @@
 
   /* ===================== SECTION 3: rotina / parede de tijolos ===================== */
   .wall{
-    display:flex; flex-direction:column-reverse;
+    display:flex; flex-direction:column;
     gap:4px;
     margin-bottom:1.5rem;
   }
@@ -534,7 +534,7 @@
 
 <!-- ===================== SEÇÃO 1 — PERGUNTA ===================== -->
 <section id="s1">
-  <div class="step-eyebrow"><span class="num">1</span> Ponto de partida — 5 min</div>
+  <div class="step-eyebrow"><span class="num">1</span> Ponto de partida</div>
   <h2>O que você acha que um pedreiro faz?</h2>
   <p class="lede">Antes de qualquer explicação, toque nas palavras que você acha que fazem parte do dia de um pedreiro. Depois, vamos pensar juntos numa pergunta.</p>
 
@@ -562,7 +562,7 @@
 
 <!-- ===================== SEÇÃO 2 — HISTÓRIA / CHECKLIST ===================== -->
 <section id="s2">
-  <div class="step-eyebrow"><span class="num">2</span> Vamos acompanhar o pedreiro — 10 min</div>
+  <div class="step-eyebrow"><span class="num">2</span> Vamos acompanhar o pedreiro</div>
   <h2>João vai construir uma parede</h2>
   <p class="lede">Leia a situação de João e, na ordem, vá tocando em cada item da lista para descobrir o que ele precisa resolver <strong>antes</strong> de colocar o primeiro tijolo.</p>
 
@@ -586,9 +586,9 @@
 
 <!-- ===================== SEÇÃO 3 — ROTINA / PAREDE ===================== -->
 <section id="s3">
-  <div class="step-eyebrow"><span class="num">3</span> Um dia de trabalho — 10 min</div>
+  <div class="step-eyebrow"><span class="num">3</span> Um dia de trabalho</div>
   <h2>Erga a parede da rotina de João</h2>
-  <p class="lede">Cada tijolo é um horário do dia. Toque em <strong>"Colocar próximo tijolo"</strong> para revelar a rotina, de baixo para cima — do início ao fim do expediente.</p>
+  <p class="lede">Cada tijolo é um horário do dia. Toque em <strong>"Colocar próximo tijolo"</strong> para revelar a rotina, do início ao fim do expediente — começando pela chegada, às 07h.</p>
 
   <div class="wall-controls">
     <button class="btn btn-primary" id="btnBrick">🧱 Colocar próximo tijolo</button>
@@ -632,7 +632,7 @@
 
 <!-- ===================== SEÇÃO 5 — PROBLEMAS / PRIORIDADE ===================== -->
 <section id="s5">
-  <div class="step-eyebrow"><span class="num">4</span> E se aparecer um problema? — 10 min</div>
+  <div class="step-eyebrow"><span class="num">4</span> E se aparecer um problema?</div>
   <h2>João estava levantando a parede quando...</h2>
   <p class="lede">...percebeu que faltavam alguns detalhes para o dia correr bem. Arraste cada situação para a coluna que você acha correta: <strong>urgente</strong>, <strong>importante</strong> ou <strong>pode esperar</strong>. Em celular, toque numa situação e depois toque na coluna desejada.</p>
 
@@ -763,11 +763,11 @@
 
   // ---------- section 3: brick wall schedule ----------
   var schedule = [
-    {time:'7h00', act:'Chegada e organização', cat:'organiza'},
-    {time:'7h15', act:'Conferir serviço', cat:'organiza'},
-    {time:'7h30', act:'Separar ferramentas e materiais', cat:'organiza'},
-    {time:'8h00', act:'Preparar massa', cat:'organiza'},
-    {time:'8h30', act:'Levantar parede', cat:'execucao'},
+    {time:'07h00', act:'Chegada e organização', cat:'organiza'},
+    {time:'07h15', act:'Conferir serviço', cat:'organiza'},
+    {time:'07h30', act:'Separar ferramentas e materiais', cat:'organiza'},
+    {time:'08h00', act:'Preparar massa', cat:'organiza'},
+    {time:'08h30', act:'Levantar parede', cat:'execucao'},
     {time:'10h00', act:'Pausa', cat:'pausa'},
     {time:'10h15', act:'Continuar a parede', cat:'execucao'},
     {time:'12h00', act:'Almoço', cat:'pausa'},
